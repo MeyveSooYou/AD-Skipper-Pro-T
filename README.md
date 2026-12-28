@@ -47,19 +47,4 @@ When installing via sideloaded APK, Android may initially disable the Accessibil
 
 ---
 
-## Project Structure
-
-```text
-app/src/main/
-├── java/com/example/autoadskipper/
-│   ├── MainActivity.kt         # Power button dashboard & skipped ads counter
-│   ├── SettingsActivity.kt     # Scan interval slider & whitelist selector
-│   ├── AdSkipperService.kt     # Hybrid accessibility + OCR engine & auto-return
-│   ├── ImageAdDetector.kt      # On-device ML Kit text detection
-│   └── AppPreferences.kt       # Local SharedPreferences storage
-└── res/
-    ├── drawable/               # Custom logo, power ring, card shapes
-    ├── layout/                 # Dark emerald Material layouts
-    ├── values/strings.xml      # English (Default)
-    └── values-tr/strings.xml   # Turkish (Auto-detected)
 ```
