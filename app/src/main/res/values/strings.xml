@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ad Skipper Pro</string>
+    <string name="accessibility_service_desc">Detects and automatically clicks close/skip buttons on rewarded ads.</string>
+
+    <!-- Main Screen -->
+    <string name="title_brand_prefix">Ad</string>
+    <string name="title_brand_suffix">Skipper Pro</string>
+    <string name="status_skip_ads">Skip Ads</string>
+    <string name="status_active">Service Active &amp; Ready</string>
+    <string name="status_off">Service Off</string>
+    <string name="status_tap_to_enable">Tap to Enable</string>
+    <string name="total_skipped">Total Skipped Ads</string>
+    <string name="toast_enable_service">Please enable the Ad Skipper Pro accessibility service.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="auto_skip_title">Auto Skip</string>
+    <string name="auto_skip_desc">Automatically click when ad close button is detected</string>
+    <string name="scan_interval_format">Scan Interval: %1$d sec</string>
+    <string name="whitelist_title">Target Apps (Whitelist)</string>
+    <string name="whitelist_all">Active on all apps</string>
+    <string name="whitelist_count">%1$d apps selected</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_desc">Show info when an ad is skipped</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Ad Skipper Pro v1.1.1</string>
+    <string name="dialog_whitelist_title">Select Apps (Whitelist)</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="toast_apps_saved">%1$d apps selected.</string>
+</resources>
